@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Para Mica :D</title>
+  <meta name="claude:search" content="Recorrido animado dibujado con letras: un ramo de lirios blancos y tulipanes, un campo en flor, las playas de Montevideo, el fondo del mar, Fushimi Inari en Kioto, una cámara analógica, una Navidad y un mensaje de despedida. Se avanza deslizando.">
+  <style>
+    /* Respaldo mínimo: el resto del diseño está en estilos.css */
+    body { margin: 0; background: #000; color: #eee; }
+    #lienzo { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; }
+    main section { min-height: 100vh; }
+  </style>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <canvas id="lienzo" aria-hidden="true"></canvas>
+  <main>
+    <section><header><h1>Para Mica :D</h1><p>Desliza para seguir ↓</p></header></section>
+    <section><header><h2>El campo</h2><p>Hierba, flores silvestres y mariposas al atardecer.</p></header></section>
+    <section><header><h2>Montevideo</h2><p>Arena ancha, la rambla y el Cerro frente al Río de la Plata.</p></header></section>
+    <section><header><h2>Bajo el agua</h2><p>Peces, cangrejos, caracoles, almejas y un pulpo. Toca para asustar a los peces.</p></header></section>
+    <section><header><h2>Fushimi Inari</h2><p>Kioto. Toca para avanzar entre los torii.</p></header></section>
+    <section><header><h2>Clic</h2><p>Un apereá posando. Toca para sacar la foto.</p></header></section>
+    <section><header><h2>Feliz Navidad</h2><p>Toca para abrir el regalo.</p></header></section>
+    <section class="fin"><header><h2>¡Gracias por verlo! &lt;3</h2></header></section>
+  </main>
+  <img id="mifoto" src="aperea.jpg" alt="Foto de un apereá" onerror="this.removeAttribute('src')">
+  <div id="firma"></div>
+  <div id="ayuda">
+    <span class="raton">L o doble clic: letras · Espacio: pausa · Ratón: viento</span>
+    <span class="tactil">Doble toque: letras · Gira o desliza de lado: viento</span>
+  </div>
+  <button id="inclinar" type="button" hidden>Activar viento al inclinar</button>
+  <script src="ajustes.js"></script>
+  <script src="flores.js"></script>
+  <script src="escenas.js"></script>
+  <script src="momentos.js"></script>
+</body>
+</html>
